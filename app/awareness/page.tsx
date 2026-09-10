@@ -29,12 +29,6 @@ import {
   Instagram,
 } from "lucide-react";
 
-export const metadata: Metadata = {
-  title: "Stroke Awareness & Education Hub | StrokeShield",
-  description:
-    "A free, bilingual community resource on stroke: warning signs, risk factors, prevention, the latest research, downloadable BE FAST guides, and the partners working with us across Northern Virginia.",
-};
-
 const beFast = [
   {
     letter: "B",
